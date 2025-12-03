@@ -1,0 +1,6 @@
+id=force_stop_12h
+name=Force Stop 12h Loop
+version=1.0
+versionCode=1
+author=will2020br
+description=Roda force_stop_user.sh a cada 12h (loop sleep, sem cron)
